@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///home/labib/projects/wanderlust/src/app/favicon.ico.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,0IAAG;IAAEC,OAAO;IAAIC,QAAQ;AAAG"}},
+    {"offset": {"line": 17, "column": 0}, "map": {"version":3,"sources":["file:///home/labib/projects/wanderlust/src/app/page.js"],"sourcesContent":["import Image from \"next/image\";\nimport Navbar from \"./components/Navbar\";\n\nexport default function Home() {\n  return (\n    <div >\n       {/* <Navbar></Navbar> */}\n      home page\n      \n    </div>\n  );\n}\n"],"names":["Home"],"mappings":";;;;;AACA;;;;AAEe,SAASA;IACtB,qBACE,8OAAC;kBAC2B;;;;;;AAKhC"}}]
+}
