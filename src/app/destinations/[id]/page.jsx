@@ -1,5 +1,9 @@
 import React from 'react';
 import Image from 'next/image';
+import { EditModal } from '@/app/components/EditModal';
+import Link from 'next/link';
+// import Button from '@/app/components/Button';
+// import Button from '@heroui/react '
 const  DestinationDetailsPage = async ({params}) => {
     const {id} = await  params;
     const res = await fetch(`http://localhost:5000/destinations/${id}`, {
@@ -18,7 +22,10 @@ const { destinationName, country, category, description, imageUrl, price, durati
     return (
        <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
       {/* Top Bar */}
+      {/* <Button>Edit</Button>
+      butt */}
       <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
+       {/* <EditModal destination={destination} /> */}
         <a
           href="/destinations"
           className="inline-flex items-center gap-2 text-sm text-neutral-600 hover:text-neutral-950"
@@ -26,24 +33,18 @@ const { destinationName, country, category, description, imageUrl, price, durati
           <span aria-hidden="true">←</span>
           <span>Back to Destinations</span>
         </a>
-
+          {/* <Button>Edit</Button> */}
         <div className="flex items-center gap-2.5">
-          <button
-            type="button"
-            className="inline-flex items-center gap-1.5 rounded border border-neutral-300 bg-white px-3.5 py-1.5 text-sm font-medium text-neutral-800 hover:bg-neutral-50"
-          >
-            <span>✎</span>
-            <span>Edit</span>
-          </button>
+  <EditModal destination={destination} />
 
-          <button
-            type="button"
-            className="inline-flex items-center gap-1.5 rounded border border-rose-200 bg-white px-3.5 py-1.5 text-sm font-medium text-rose-600 hover:bg-rose-50"
-          >
-            <span>✕</span>
-            <span>Cancel</span>
-          </button>
-        </div>
+  <button
+    type="button"
+    className="inline-flex items-center gap-1.5 rounded border border-rose-200 bg-white px-3.5 py-1.5 text-sm font-medium text-rose-600 hover:bg-rose-50"
+  >
+    <span>✕</span>
+    <span>Cancel</span>
+  </button>
+</div>
       </div>
 
       {/* Hero Image */}
