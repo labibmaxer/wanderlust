@@ -148,18 +148,17 @@ export function EditModal({destination}) {
                     </div>
                   </div>
 
-                  <Button type="submit" variant="outline" className="rounded-none w-full bg-cyan-500 text-white">
-                    Save Changes
-                  </Button>
+            <Modal.Footer>
+              <Button slot="close" type="submit" variant="secondary">
+              Save Changes
+              </Button>
+            </Modal.Footer>
+                
                 </form>
               </Surface>
             </Modal.Body>
 
-            <Modal.Footer>
-              <Button slot="close" variant="secondary">
-                Cancel
-              </Button>
-            </Modal.Footer>
+           
           </Modal.Dialog>
         </Modal.Container>
       </Modal.Backdrop>
