@@ -7,7 +7,7 @@ const Navbar = () => {
         <nav className="flex justify-between bg-white p-4">
            <ul className='flex gap-3'>
              <li><Link href="/">Home</Link></li>
-             <li><Link href="/destinations">Destinations</Link></li>
+             <li><Link href="/add-destinations">Destinations</Link></li>
              <li><Link href="/my-bookings">My bookings</Link></li>
            </ul>
            <div>
