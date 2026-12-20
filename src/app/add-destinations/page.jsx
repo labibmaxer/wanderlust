@@ -9,8 +9,8 @@ const AddDestinationPage = () => {
         const formData = new FormData(event.target);
         const destination = Object.fromEntries(formData.entries());
         console.log(destination);
-       const response = await fetch('https://http://localhost:5000/destinations', {
-            method: 'POST',
+const response = await fetch('http://localhost:5000/destinations', {
+                method: 'POST',
             headers: {
                 'content-Type': 'application/json',
             },

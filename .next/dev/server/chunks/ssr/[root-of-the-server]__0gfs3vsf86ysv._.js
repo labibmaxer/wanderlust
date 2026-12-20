@@ -498,7 +498,7 @@ const Navbar = ()=>{
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                                 href: "/add-destinations",
-                                children: "Destinations"
+                                children: "Add Destinations"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/components/Navbar.jsx",
                                 lineNumber: 10,
@@ -522,6 +522,20 @@ const Navbar = ()=>{
                             fileName: "[project]/src/app/components/Navbar.jsx",
                             lineNumber: 11,
                             columnNumber: 14
+                        }, ("TURBOPACK compile-time value", void 0)),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
+                                href: "/destinations",
+                                children: " Destinations"
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/components/Navbar.jsx",
+                                lineNumber: 12,
+                                columnNumber: 31
+                            }, ("TURBOPACK compile-time value", void 0))
+                        }, void 0, false, {
+                            fileName: "[project]/src/app/components/Navbar.jsx",
+                            lineNumber: 12,
+                            columnNumber: 27
                         }, ("TURBOPACK compile-time value", void 0))
                     ]
                 }, void 0, true, {
@@ -537,12 +551,12 @@ const Navbar = ()=>{
                         alt: "Logo"
                     }, void 0, false, {
                         fileName: "[project]/src/app/components/Navbar.jsx",
-                        lineNumber: 14,
+                        lineNumber: 16,
                         columnNumber: 13
                     }, ("TURBOPACK compile-time value", void 0))
                 }, void 0, false, {
                     fileName: "[project]/src/app/components/Navbar.jsx",
-                    lineNumber: 13,
+                    lineNumber: 15,
                     columnNumber: 12
                 }, ("TURBOPACK compile-time value", void 0)),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -554,12 +568,12 @@ const Navbar = ()=>{
                                 children: "Profile"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/components/Navbar.jsx",
-                                lineNumber: 17,
+                                lineNumber: 19,
                                 columnNumber: 18
                             }, ("TURBOPACK compile-time value", void 0))
                         }, void 0, false, {
                             fileName: "[project]/src/app/components/Navbar.jsx",
-                            lineNumber: 17,
+                            lineNumber: 19,
                             columnNumber: 14
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -568,12 +582,12 @@ const Navbar = ()=>{
                                 children: "Login"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/components/Navbar.jsx",
-                                lineNumber: 18,
+                                lineNumber: 20,
                                 columnNumber: 18
                             }, ("TURBOPACK compile-time value", void 0))
                         }, void 0, false, {
                             fileName: "[project]/src/app/components/Navbar.jsx",
-                            lineNumber: 18,
+                            lineNumber: 20,
                             columnNumber: 14
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -582,18 +596,18 @@ const Navbar = ()=>{
                                 children: "SignUp"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/components/Navbar.jsx",
-                                lineNumber: 19,
+                                lineNumber: 21,
                                 columnNumber: 18
                             }, ("TURBOPACK compile-time value", void 0))
                         }, void 0, false, {
                             fileName: "[project]/src/app/components/Navbar.jsx",
-                            lineNumber: 19,
+                            lineNumber: 21,
                             columnNumber: 14
                         }, ("TURBOPACK compile-time value", void 0))
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/components/Navbar.jsx",
-                    lineNumber: 16,
+                    lineNumber: 18,
                     columnNumber: 12
                 }, ("TURBOPACK compile-time value", void 0))
             ]
