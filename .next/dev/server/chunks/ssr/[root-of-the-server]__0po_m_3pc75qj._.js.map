@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///home/labib/projects/wanderlust/src/app/destinations/page.jsx"],"sourcesContent":["import React from 'react';\n// import DestinationCard from './Destinations';\nconst DestinationsPage = async () => {\n    const res = await fetch('http://localhost:5000/destinations');\n    const destinations = await res.json();\n    return (\n        <div>\n            <h1>All Destinations</h1>\n            <div>\n                {destinations.map((destination) => (\n                    <DestinationCard key={destination.id} destination={destination} />\n                ))}\n            </div>\n        </div>\n    );\n};\n\nexport default DestinationsPage;"],"names":["DestinationsPage","res","fetch","destinations","json","map","destination","DestinationCard","id"],"mappings":";;;;;AAAA;;;AACA,gDAAgD;AAChD,MAAMA,mBAAmB;IACrB,MAAMC,MAAM,MAAMC,MAAM;IACxB,MAAMC,eAAe,MAAMF,IAAIG,IAAI;IACnC,qBACI,8OAAC;;0BACG,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;0BACID,aAAaE,GAAG,CAAC,CAACC,4BACf,8OAACC;wBAAqCD,aAAaA;uBAA7BA,YAAYE,EAAE;;;;;;;;;;;;;;;;AAKxD;uCAEeR"}},
-    {"offset": {"line": 48, "column": 0}, "map": {"version":3,"sources":["file:///home/labib/projects/wanderlust/src/app/favicon.ico.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,0IAAG;IAAEC,OAAO;IAAIC,QAAQ;AAAG"}}]
-}
