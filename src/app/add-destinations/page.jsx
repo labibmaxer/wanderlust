@@ -1,14 +1,32 @@
-import { FieldError, ListBox } from '@heroui/react';
+'use client';
+import { Card, FieldError, ListBox } from '@heroui/react';
 import { Button, Input, Label, Select, TextArea, TextField } from '@heroui/react';
 import React from 'react';
 
 const AddDestinationPage = () => {
+    const onSubmit = async (event) => {
+        event.preventDefault();
+        const formData = new FormData(event.target);
+        const destination = Object.fromEntries(formData.entries());
+        console.log(destination);
+       const response = await fetch('https://http://localhost:5000/destinations', {
+            method: 'POST',
+            headers: {
+                'content-Type': 'application/json',
+            },
+            body: JSON.stringify(destination)
+        })
+        const data = await response.json();
+        console.log(data);
+        
+    }
     return (
-        <div>
-            <h1>Add Destination</h1>
-
-            <form
-            className="p-10 space-y-8"
+        <div className="p-10 max-w-7xl mx-auto">
+            <h1 className='text-2xl font-bold'>Add Destination</h1>
+<Card>
+      <form
+          onSubmit={onSubmit}
+          className="p-10 space-y-8 w-3xl"
           >
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {/* Destination Name */}
@@ -132,12 +150,16 @@ const AddDestinationPage = () => {
             <Button
               type="submit"
               variant="outline"
-              isLoading={isPending}
+            //   isLoading={isPending} 
               className=" rounded-none w-full bg-cyan-500 text-white"
             >
-              {isPending ? "Adding Package..." : "Add Travel Package"}
+                Add Destination
+              {/* {isPending ? "Adding Package..." : "Add Travel Package"} */}
             </Button>
           </form>
+
+</Card>
+       
         </div>
     );
 };
