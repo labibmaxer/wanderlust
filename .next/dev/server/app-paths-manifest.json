@@ -1,4 +1,4 @@
 {
-  "/_not-found/page": "app/_not-found/page.js",
+  "/add-destinations/page": "app/add-destinations/page.js",
   "/page": "app/page.js"
 }
