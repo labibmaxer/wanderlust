@@ -2,6 +2,8 @@ import React from 'react';
 import Image from 'next/image';
 import { EditModal } from '@/app/components/EditModal';
 import Link from 'next/link';
+// import DeleteAlert from '@/app/components/DeleteAlert';
+import { DeleteAlert } from '@/app/components/DeleteAlert';
 // import Button from '@/app/components/Button';
 // import Button from '@heroui/react '
 const  DestinationDetailsPage = async ({params}) => {
@@ -26,24 +28,25 @@ const { destinationName, country, category, description, imageUrl, price, durati
       butt */}
       <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
        {/* <EditModal destination={destination} /> */}
-        <a
+        <Link
           href="/destinations"
           className="inline-flex items-center gap-2 text-sm text-neutral-600 hover:text-neutral-950"
         >
           <span aria-hidden="true">←</span>
           <span>Back to Destinations</span>
-        </a>
+        </Link>
+        {/* <DeleteAlert destinationId={id} /> */}
           {/* <Button>Edit</Button> */}
         <div className="flex items-center gap-2.5">
   <EditModal destination={destination} />
-
-  <button
+ <DeleteAlert   />
+  {/* <button
     type="button"
     className="inline-flex items-center gap-1.5 rounded border border-rose-200 bg-white px-3.5 py-1.5 text-sm font-medium text-rose-600 hover:bg-rose-50"
   >
     <span>✕</span>
     <span>Cancel</span>
-  </button>
+  </button> */}
 </div>
       </div>
 
