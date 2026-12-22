@@ -23,6 +23,11 @@ const SignupPage = () => {
  alert(error.message);
          }
     }
+    const handleGoogleSignIn = async () => {
+ await authClient.signIn.social({
+    provider: "google", 
+    });
+}
     return (
         <div>
             <div className="flex justify-center items-center h-20 bg-gray-100 mb-8">
@@ -87,6 +92,10 @@ const SignupPage = () => {
       
       </div>
     </Form>
+    <div>or </div>
+    <div>
+        <Button onClick={handleGoogleSignIn} className={'w-full rounded-none'} > Sign in with google </Button>
+    </div>
         </Card>
          </div>
     );
