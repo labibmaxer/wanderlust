@@ -18,7 +18,7 @@ const Navbar = () => {
            <ul className='flex gap-3'>
              <li><Link href="/profile">Profile</Link></li>
              <li><Link href="/login">Login</Link></li>
-             <li><Link href="/signup">SignUp</Link></li>
+             <li><Link href="/signUp">SignUp</Link></li>
            </ul>
         </nav>
         </div>
