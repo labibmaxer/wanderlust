@@ -1,6 +1,7 @@
 'use client'
 import { Button, Card, Form } from '@heroui/react';
 import React from 'react';
+import { redirect } from 'next/navigation';
 import { TextField, Label, Input, FieldError, Description } from '@heroui/react';
 import { Check } from '@gravity-ui/icons';
 import { authClient } from '../../lib/authClient';
