@@ -4,6 +4,7 @@ import { EditModal } from '@/app/components/EditModal';
 import Link from 'next/link';
 // import DeleteAlert from '@/app/components/DeleteAlert';
 import { DeleteAlert } from '@/app/components/DeleteAlert';
+import BookingCard from '@/app/components/BookingCard';
 // import Button from '@/app/components/Button';
 // import Button from '@heroui/react '
 const  DestinationDetailsPage = async ({params}) => {
@@ -108,49 +109,7 @@ const { destinationName, country, category, description, imageUrl, price, durati
         </section>
 
         {/* Right Column: Booking Card Layout */}
-        <aside className="lg:col-span-4">
-          <div className="rounded-md border border-neutral-200 bg-white p-6 shadow-xs">
-            <p className="text-xs text-neutral-500">Starting from</p>
-            <div className="mt-1 flex items-baseline gap-1.5">
-              <span className="text-3xl font-semibold text-sky-600">
-                ${price}
-              </span>
-              <span className="text-xs text-neutral-500">per person</span>
-            </div>
-
-            <div className="mt-5">
-              <input
-                type="text"
-                defaultValue={departureDate}
-                readOnly
-                className="w-full rounded border border-neutral-300 bg-neutral-50 px-3 py-2 text-sm text-neutral-800"
-              />
-            </div>
-
-            <button
-              type="button"
-              className="mt-4 flex w-full items-center justify-center gap-2 rounded bg-sky-600 px-4 py-2.5 text-sm font-medium text-white hover:bg-sky-700"
-            >
-              <span>Book Now</span>
-              <span aria-hidden="true">→</span>
-            </button>
-
-            <ul className="mt-5 space-y-2 text-xs text-neutral-600">
-              <li className="flex items-center gap-2">
-                <span className="text-emerald-600">✓</span>
-                <span>Free cancellation up to 7 days</span>
-              </li>
-              <li className="flex items-center gap-2">
-                <span className="text-emerald-600">✓</span>
-                <span>Travel insurance included</span>
-              </li>
-              <li className="flex items-center gap-2">
-                <span className="text-emerald-600">✓</span>
-                <span>24/7 customer support</span>
-              </li>
-            </ul>
-          </div>
-        </aside>
+        <BookingCard destination={destination} ></BookingCard>
       </div>
     </main>
     );

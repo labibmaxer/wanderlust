@@ -1,6 +1,7 @@
  import React from 'react';
 import Image from 'next/image';
 import Link from "next/link";
+import BookingCard from './BookingCard';
 
 const DestinationCard = ({ destination }) => {
   const {
@@ -85,7 +86,8 @@ const DestinationCard = ({ destination }) => {
 
         {/* CTA Link */}
         <div className="pt-3">
-          <Link
+       <div>
+                <Link
             href={_id ? `/destinations/${_id}` : "/destinations"}
             className="inline-flex items-center gap-2 text-sm font-medium tracking-wide text-cyan-500 uppercase underline underline-offset-4 hover:text-cyan-600"
           >
@@ -101,6 +103,7 @@ const DestinationCard = ({ destination }) => {
               <path d="M7 17L17 7M17 7H8M17 7v9" />
             </svg>
           </Link>
+        </div>
         </div>
       </div>
     </article>
