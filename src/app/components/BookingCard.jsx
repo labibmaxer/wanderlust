@@ -4,8 +4,9 @@ import { DateField, Label } from '@heroui/react';
 import { authClient } from '@/lib/authClient';
 
 const BookingCard = ({ destination }) => {
-  const { data: session, isPending } = authClient.useUser();
-  const user = session?.user;
+
+ const { data: session, isPending } = authClient.useSession();
+const user = session?.user;
 
   const { price, _id, destinationName, country } = destination;
   const [departureDate, setDepartureDate] = useState(null);

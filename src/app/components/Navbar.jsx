@@ -5,11 +5,8 @@ import Image from 'next/image';
 import { Button } from '@heroui/react';
 import { authClient } from '@/lib/authClient';
 const Navbar = () => {
-  const {
-    data: session,
-    
-    } = authClient.useUser();
-    const user = session?.user
+const { data: session, isPending } = authClient.useSession();
+const user = session?.user;
   
     return (
         <div className=''> 
